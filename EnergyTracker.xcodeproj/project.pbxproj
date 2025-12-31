@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		E065B9232F04EEF70029F728 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E065B9092F04EEF60029F728 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E065B9102F04EEF60029F728;
+			remoteInfo = EnergyTracker;
+		};
+		E065B92D2F04EEF70029F728 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E065B9092F04EEF60029F728 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E065B9102F04EEF60029F728;
+			remoteInfo = EnergyTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E065B9112F04EEF60029F728 /* EnergyTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EnergyTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E065B9222F04EEF70029F728 /* EnergyTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EnergyTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E065B92C2F04EEF70029F728 /* EnergyTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EnergyTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E065B9132F04EEF60029F728 /* EnergyTracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EnergyTracker;
+			sourceTree = "<group>";
+		};
+		E065B9252F04EEF70029F728 /* EnergyTrackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EnergyTrackerTests;
+			sourceTree = "<group>";
+		};
+		E065B92F2F04EEF70029F728 /* EnergyTrackerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = EnergyTrackerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E065B90E2F04EEF60029F728 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E065B91F2F04EEF70029F728 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E065B9292F04EEF70029F728 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E065B9082F04EEF60029F728 = {
+			isa = PBXGroup;
+			children = (
+				E065B9132F04EEF60029F728 /* EnergyTracker */,
+				E065B9252F04EEF70029F728 /* EnergyTrackerTests */,
+				E065B92F2F04EEF70029F728 /* EnergyTrackerUITests */,
+				E065B9122F04EEF60029F728 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E065B9122F04EEF60029F728 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E065B9112F04EEF60029F728 /* EnergyTracker.app */,
+				E065B9222F04EEF70029F728 /* EnergyTrackerTests.xctest */,
+				E065B92C2F04EEF70029F728 /* EnergyTrackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E065B9102F04EEF60029F728 /* EnergyTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E065B9362F04EEF70029F728 /* Build configuration list for PBXNativeTarget "EnergyTracker" */;
+			buildPhases = (
+				E065B90D2F04EEF60029F728 /* Sources */,
+				E065B90E2F04EEF60029F728 /* Frameworks */,
+				E065B90F2F04EEF60029F728 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E065B9132F04EEF60029F728 /* EnergyTracker */,
+			);
+			name = EnergyTracker;
+			packageProductDependencies = (
+			);
+			productName = EnergyTracker;
+			productReference = E065B9112F04EEF60029F728 /* EnergyTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E065B9212F04EEF70029F728 /* EnergyTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E065B9392F04EEF70029F728 /* Build configuration list for PBXNativeTarget "EnergyTrackerTests" */;
+			buildPhases = (
+				E065B91E2F04EEF70029F728 /* Sources */,
+				E065B91F2F04EEF70029F728 /* Frameworks */,
+				E065B9202F04EEF70029F728 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E065B9242F04EEF70029F728 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E065B9252F04EEF70029F728 /* EnergyTrackerTests */,
+			);
+			name = EnergyTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = EnergyTrackerTests;
+			productReference = E065B9222F04EEF70029F728 /* EnergyTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E065B92B2F04EEF70029F728 /* EnergyTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E065B93C2F04EEF70029F728 /* Build configuration list for PBXNativeTarget "EnergyTrackerUITests" */;
+			buildPhases = (
+				E065B9282F04EEF70029F728 /* Sources */,
+				E065B9292F04EEF70029F728 /* Frameworks */,
+				E065B92A2F04EEF70029F728 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E065B92E2F04EEF70029F728 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E065B92F2F04EEF70029F728 /* EnergyTrackerUITests */,
+			);
+			name = EnergyTrackerUITests;
+			packageProductDependencies = (
+			);
+			productName = EnergyTrackerUITests;
+			productReference = E065B92C2F04EEF70029F728 /* EnergyTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E065B9092F04EEF60029F728 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					E065B9102F04EEF60029F728 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					E065B9212F04EEF70029F728 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = E065B9102F04EEF60029F728;
+					};
+					E065B92B2F04EEF70029F728 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = E065B9102F04EEF60029F728;
+					};
+				};
+			};
+			buildConfigurationList = E065B90C2F04EEF60029F728 /* Build configuration list for PBXProject "EnergyTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E065B9082F04EEF60029F728;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E065B9122F04EEF60029F728 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E065B9102F04EEF60029F728 /* EnergyTracker */,
+				E065B9212F04EEF70029F728 /* EnergyTrackerTests */,
+				E065B92B2F04EEF70029F728 /* EnergyTrackerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E065B90F2F04EEF60029F728 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E065B9202F04EEF70029F728 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E065B92A2F04EEF70029F728 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E065B90D2F04EEF60029F728 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E065B91E2F04EEF70029F728 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E065B9282F04EEF70029F728 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E065B9242F04EEF70029F728 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E065B9102F04EEF60029F728 /* EnergyTracker */;
+			targetProxy = E065B9232F04EEF70029F728 /* PBXContainerItemProxy */;
+		};
+		E065B92E2F04EEF70029F728 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E065B9102F04EEF60029F728 /* EnergyTracker */;
+			targetProxy = E065B92D2F04EEF70029F728 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E065B9342F04EEF70029F728 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E065B9352F04EEF70029F728 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		E065B9372F04EEF70029F728 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EnergyTracker/EnergyTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"EnergyTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.darcykenworthy.EnergyTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E065B9382F04EEF70029F728 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EnergyTracker/EnergyTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"EnergyTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.darcykenworthy.EnergyTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E065B93A2F04EEF70029F728 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.darcykenworthy.EnergyTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EnergyTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/EnergyTracker";
+			};
+			name = Debug;
+		};
+		E065B93B2F04EEF70029F728 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.darcykenworthy.EnergyTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EnergyTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/EnergyTracker";
+			};
+			name = Release;
+		};
+		E065B93D2F04EEF70029F728 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.darcykenworthy.EnergyTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = EnergyTracker;
+			};
+			name = Debug;
+		};
+		E065B93E2F04EEF70029F728 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.darcykenworthy.EnergyTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = EnergyTracker;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E065B90C2F04EEF60029F728 /* Build configuration list for PBXProject "EnergyTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E065B9342F04EEF70029F728 /* Debug */,
+				E065B9352F04EEF70029F728 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E065B9362F04EEF70029F728 /* Build configuration list for PBXNativeTarget "EnergyTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E065B9372F04EEF70029F728 /* Debug */,
+				E065B9382F04EEF70029F728 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E065B9392F04EEF70029F728 /* Build configuration list for PBXNativeTarget "EnergyTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E065B93A2F04EEF70029F728 /* Debug */,
+				E065B93B2F04EEF70029F728 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E065B93C2F04EEF70029F728 /* Build configuration list for PBXNativeTarget "EnergyTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E065B93D2F04EEF70029F728 /* Debug */,
+				E065B93E2F04EEF70029F728 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E065B9092F04EEF60029F728 /* Project object */;
+}
