@@ -22,9 +22,8 @@ struct ElectricityApp: App {
 class AppDelegate: NSObject, NSApplicationDelegate {
     var statusItem: NSStatusItem!
     var updateTimer: Timer?
-    var cachedData: [ComEdResponse] = []
     var popover = NSPopover()
-    var cachedForecast: [HourlyForecast] = []
+    let store = PriceStore()
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
@@ -36,23 +35,31 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         updatePrice()
         updateForecast()
 
-        popover.contentViewController = NSHostingController(rootView: PriceChartView(data: [],forecast: [],                        onRefresh: { [weak self] in
-            self?.updatePrice()
-            self?.updateForecast()
-        },
-        onQuit: {
-            NSApplication.shared.terminate(nil)
-        }
-))
+        popover.contentViewController = NSHostingController(rootView: PriceChartView(store: store,
+            onRefresh: { [weak self] in
+                self?.updatePrice()
+                self?.updateForecast()
+            },
+            onQuit: {
+                NSApplication.shared.terminate(nil)
+            }
+        ))
         popover.behavior = .transient
 
-        // Schedule repeating updates - 15 minutes
+        // Schedule repeating updates - 5 minutes
         updateTimer=Timer.scheduledTimer(
-            withTimeInterval: 900,  // seconds
+            withTimeInterval: 300,  // seconds
             repeats: true
         ) { [weak self] _ in
             self?.updatePrice()
         }
+        updateTimer=Timer.scheduledTimer(
+            withTimeInterval: 43200,  // seconds
+            repeats: true
+        ) { [weak self] _ in
+            self?.updateForecast()
+        }
+
     }
     
     @objc func handleClick() {
@@ -62,8 +69,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             if let button = statusItem.button {
                 popover.contentViewController = NSHostingController(
                     rootView: PriceChartView(
-                        data: cachedData,
-                        forecast: cachedForecast,
+                        store: store,
                         onRefresh: { [weak self] in
                             self?.updatePrice()
                             self?.updateForecast()
@@ -85,7 +91,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
                 let historicalData = try await fetchComEdData(startDate: startDate, endDate: endDate)
                 let forecast = generateForecast(from: historicalData)
                 await MainActor.run {
-                    cachedForecast = forecast
+                    store.forecast = forecast
                 }
             } catch {
                 print("Forecast update failed: \(error)")
@@ -97,9 +103,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         Task {
             do {
                 let data = try await fetchComEdData()
-                cachedData = data
+                let now = Date()
                 let avgPrice = try trailingHourAverage(from: data)
                 await MainActor.run {
+                    store.data = data
+                    store.lastUpdate = now
                     statusItem.button?.title = String(format: "⚡ %.2f¢", avgPrice.price)
                 }
             } catch {
@@ -172,6 +180,12 @@ struct HourlyForecast {
     let price: Double
 }
 
+final class PriceStore: ObservableObject {
+    @Published var data: [ComEdResponse] = []
+    @Published var forecast: [HourlyForecast] = []
+    @Published var lastUpdate: Date?
+}
+
 func generateForecast(from historicalData: [ComEdResponse]) -> [HourlyForecast] {
     var hourlyPrices: [Int: [Double]] = [:]
     
@@ -198,11 +212,10 @@ func generateForecast(from historicalData: [ComEdResponse]) -> [HourlyForecast] 
 
 // Chart view with forecast
 struct PriceChartView: View {
-    let data: [ComEdResponse]
-    let forecast: [HourlyForecast]
+    @ObservedObject var store: PriceStore
     let onRefresh: () -> Void
     let onQuit: () -> Void
-
+    
     private var midnightToday: Date {
         Calendar.current.startOfDay(for: Date())
     }
@@ -212,7 +225,7 @@ struct PriceChartView: View {
     }
     
     private var chartData: [(Date, Double)] {
-        data.compactMap { response in
+        store.data.compactMap { response in
             guard let millis = Int64(response.millisUTC),
                   let price = Double(response.price) else { return nil }
             let timestamp = Date(timeIntervalSince1970: Double(millis) / 1000.0)
@@ -226,7 +239,7 @@ struct PriceChartView: View {
     }
     
     private var forecastData: [(Date, Double)] {
-        forecast.map { hourlyForecast in
+        store.forecast.map { hourlyForecast in
             let timestamp = Calendar.current.date(
                 bySettingHour: hourlyForecast.hour,
                 minute: 30,  // Mid-hour point
@@ -258,10 +271,6 @@ struct PriceChartView: View {
                 .help("Quit app")
             }
             .padding(.horizontal)
-
-            Text("Today's Electricity Prices")
-                .font(.headline)
-                .padding(.horizontal)
             
             Chart {
                 ForEach(chartData, id: \.0) { timestamp, price in
@@ -303,6 +312,13 @@ struct PriceChartView: View {
             }
             .frame(width: 400, height: 200)
             .padding()
+
+            if let lastUpdate = store.lastUpdate {
+                Text("Last updated: \(lastUpdate.formatted(date: .omitted, time: .standard))")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .padding(.horizontal)
+            }
             
             HStack(spacing: 16) {
                 Label("Actual", systemImage: "circle.fill")
