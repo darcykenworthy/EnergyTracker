@@ -29,9 +29,22 @@
 		E065B92C2F04EEF70029F728 /* EnergyTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EnergyTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E065B9662F050F7D0029F728 /* Exceptions for "EnergyTracker" folder in "EnergyTracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E065B9102F04EEF60029F728 /* EnergyTracker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E065B9132F04EEF60029F728 /* EnergyTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E065B9662F050F7D0029F728 /* Exceptions for "EnergyTracker" folder in "EnergyTracker" target */,
+			);
 			path = EnergyTracker;
 			sourceTree = "<group>";
 		};
